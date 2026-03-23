@@ -28,4 +28,4 @@ Collaborator at [CLI-Anything](https://github.com/HKUDS/CLI-Anything) (20k+ ★)
 
 ---
 
-[npm](https://www.npmjs.com/~sehawq) · [omer57763@gmail.com](mailto:omer57763@gmail.com)
+[npm](https://www.npmjs.com/~sehawq) · [omer57763@gmail.com](mailto:omer57763@gmail.com) · [Linkedln](https://www.linkedin.com/in/omerarsln/)
