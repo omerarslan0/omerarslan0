@@ -2,7 +2,7 @@
 
 Full-stack developer from Turkey. I build developer tools and contribute to open-source infrastructure.
 
-Collaborator at [CLI-Anything](https://github.com/HKUDS/CLI-Anything) (20k+ ★) · Contributor to [Rufus](https://github.com/pbatard/rufus) (35k+ ★) and [github-profile-trophy](https://github.com/ryo-ma/github-profile-trophy) (6k+ ★)
+Collaborator at [CLI-Anything](https://github.com/HKUDS/CLI-Anything) (30k+ ★) · Contributor to [Rufus](https://github.com/pbatard/rufus) (35k+ ★) and [github-profile-trophy](https://github.com/ryo-ma/github-profile-trophy) (6k+ ★)
 
 ---
 
