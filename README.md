@@ -10,7 +10,7 @@ Collaborator at [CLI-Anything](https://github.com/HKUDS/CLI-Anything) (65k+ ★)
 
 **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** — Making all software agent-native. Generates production-ready CLIs for any GUI application so AI agents can operate them. Collaborator with review and merge access.
 
-**[AetherLens](https://github.com/sehawq/AetherLens)** — Real-time network traffic analysis and anomaly detection. Zero-copy packet capture in Rust, .NET 8 API with gRPC streaming, Next.js dashboard with SignalR.
+**[AetherLens](https://github.com/omerarslan0/AetherLens)** — Real-time network traffic analysis and anomaly detection. Zero-copy packet capture in Rust, .NET 8 API with gRPC streaming, Next.js dashboard with SignalR.
 
 ---
 
